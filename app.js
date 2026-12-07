@@ -308,6 +308,16 @@ const EN = {
 "Le retaper": "Type it again",
 "Nouveau mot de passe ": "New password ",
 "Livrée le": "Delivered on",
+"Le QR code de ce chauffeur n'a pas encore été scanné : le téléphone n'est pas connecté. Scannez le dernier QR code dans l'application Suivi Chauffeur.": "This driver's QR code has not been scanned yet: the phone is not connected. Scan the latest QR code in the Suivi Chauffeur app.",
+" (QR code pas encore scanné)": " (QR code not scanned yet)",
+"Application chauffeur (Android)": "Driver app (Android)",
+"Envoyez ce lien au chauffeur par WhatsApp : il l'ouvre sur son téléphone et installe l'application. Si Android affiche un avertissement, touchez « Installer quand même ».": "Send this link to the driver by WhatsApp: they open it on their phone and install the app. If Android shows a warning, tap \"Install anyway\".",
+"Télécharger l'application": "Download the app",
+"Copier le lien": "Copy the link",
+"Envoyer l'application": "Send the app",
+"Installe l'application Suivi Chauffeur sur ton téléphone avec ce lien : ": "Install the Suivi Chauffeur app on your phone with this link: ",
+"Installez l'application « Suivi Chauffeur » sur son téléphone Android (lien en haut de la page Chauffeurs).": "Install the \"Suivi Chauffeur\" app on their Android phone (link at the top of the Drivers page).",
+"Important : un nouveau QR code remplace le précédent. Scannez toujours le dernier QR code affiché.": "Important: a new QR code replaces the previous one. Always scan the latest QR code shown.",
 "La marchandise n'est pas encore arrivée à destination.": "The goods have not reached the destination yet.",
 "Ce lien n'est pas valide.": "This link is not valid.",
 "Arrivée à destination": "Arrived at destination",
@@ -529,6 +539,7 @@ const MESSAGES = {
   non_connecte: tr("Votre session a expiré. Reconnectez-vous."),
   consentement_requis: tr("Le chauffeur doit d'abord accepter les conditions de suivi."),
   telephone_non_relie: tr("Le téléphone de ce chauffeur n'est pas encore relié."),
+  telephone_jamais_connecte: tr("Le QR code de ce chauffeur n'a pas encore été scanné : le téléphone n'est pas connecté. Scannez le dernier QR code dans l'application Suivi Chauffeur."),
   telephone_non_protege: tr("Le téléphone de ce chauffeur n'est pas protégé contre la désinstallation. Faites l'étape 6 dans l'application Suivi Chauffeur."),
   chauffeur_introuvable: tr("Chauffeur introuvable."),
   arrivee_requise: tr("Indiquez le lieu d'arrivée."),
@@ -1144,7 +1155,7 @@ async function pageDepart(zone) {
     sb.from("appareils").select("chauffeur_id,dernier_contact,batterie,protege").eq("actif", true),
   ]);
   const tel = Object.fromEntries((telephones || []).map(t => [t.chauffeur_id, t]));
-  const prets = (chauffeurs || []).filter(c => c.consentement_le && tel[c.id] && tel[c.id].protege !== false);
+  const prets = (chauffeurs || []).filter(c => c.consentement_le && tel[c.id] && tel[c.id].dernier_contact && tel[c.id].protege !== false);
 
   if (!(chauffeurs || []).length || !prets.length) {
     zone.replaceChildren(h("h1", null, tr("Nouveau départ")),
@@ -1187,8 +1198,9 @@ async function pageDepart(zone) {
   majTrajet();
   const selCh = h("select", { id: "d-ch", required: true }, h("option", { value: "" }, tr("— Choisir le chauffeur —")),
     (chauffeurs || []).map(c => {
-      const pret = c.consentement_le && tel[c.id] && tel[c.id].protege !== false;
-      const raison = !c.consentement_le ? tr(" (conditions non acceptées)") : !tel[c.id] ? tr(" (téléphone non relié)") : tel[c.id].protege === false ? tr(" (téléphone non protégé)") : "";
+      const pret = c.consentement_le && tel[c.id] && tel[c.id].dernier_contact && tel[c.id].protege !== false;
+      const raison = !c.consentement_le ? tr(" (conditions non acceptées)") : !tel[c.id] ? tr(" (téléphone non relié)")
+        : !tel[c.id].dernier_contact ? tr(" (QR code pas encore scanné)") : tel[c.id].protege === false ? tr(" (téléphone non protégé)") : "";
       return h("option", { value: c.id, disabled: !pret }, [c.prenom, c.nom].filter(Boolean).join(" ") + (c.plaque ? " · " + c.plaque : "") + raison);
     }));
   const rayon = h("select", { id: "d-rayon" }, [[1000, "1 km (dépôt précis)"], [3000, "3 km"], [5000, "5 km (conseillé)"], [10000, "10 km (grande ville)"], [20000, "20 km"]]
@@ -1251,6 +1263,19 @@ async function pageDepart(zone) {
 }
 
 // ───────────────────────── Transitaire : chauffeurs ─────────────────────────
+// Le fichier de l'application est publié à côté du site (suivi-chauffeur.apk)
+const LIEN_APK = new URL("suivi-chauffeur.apk", location.origin + location.pathname).toString();
+function blocApplication() {
+  const msg = h("div");
+  return h("div", { class: "bloc" },
+    h("h3", null, "📱 " + tr("Application chauffeur (Android)")),
+    h("p", { class: "muet petit", style: "margin:6px 0 0" }, tr("Envoyez ce lien au chauffeur par WhatsApp : il l'ouvre sur son téléphone et installe l'application. Si Android affiche un avertissement, touchez « Installer quand même ».")),
+    h("div", { class: "btns" },
+      h("a", { class: "btn second petit", href: LIEN_APK, download: "suivi-chauffeur.apk" }, tr("Télécharger l'application")),
+      h("button", { class: "btn second petit", onclick: async () => {
+        try { await navigator.clipboard.writeText(LIEN_APK); message(msg, "ok", tr("Lien copié.")); } catch { message(msg, "info", LIEN_APK); }
+      } }, tr("Copier le lien"))), msg);
+}
 async function pageChauffeurs(zone) {
   const [{ data: chauffeurs, error }, { data: telephones }] = await Promise.all([
     sb.from("chauffeurs").select("*").order("cree_le", { ascending: false }),
@@ -1280,12 +1305,14 @@ async function pageChauffeurs(zone) {
           !c.consentement_le ? h("button", { class: "btn petit jaune", onclick: () => fenetreConsentement(c) }, tr("Lire les conditions")) : null,
           c.consentement_le ? h("button", { class: "btn petit " + (t ? "second" : "jaune"), onclick: () => fenetreRelier(c, !!t) }, t ? tr("Relier un autre téléphone") : tr("Relier son téléphone")) : null,
           h("button", { class: "btn petit second", onclick: () => fenetreChauffeur(c) }, tr("Modifier / documents")),
-          c.whatsapp ? h("a", { class: "btn petit second", href: lienWa(c.whatsapp, tr("Bonjour ") + (c.prenom || "") + ","), target: "_blank", rel: "noopener" }, "WhatsApp") : null))));
+          c.whatsapp ? h("a", { class: "btn petit second", href: lienWa(c.whatsapp, tr("Bonjour ") + (c.prenom || "") + ","), target: "_blank", rel: "noopener" }, "WhatsApp") : null,
+          c.whatsapp ? h("a", { class: "btn petit second", href: lienWa(c.whatsapp, tr("Installe l'application Suivi Chauffeur sur ton téléphone avec ce lien : ") + LIEN_APK), target: "_blank", rel: "noopener" }, tr("Envoyer l'application")) : null))));
   }
   if (!(chauffeurs || []).length) liste.append(h("div", { class: "vide bloc" }, tr("Aucun chauffeur. Ajoutez le premier.")));
   zone.replaceChildren(
     h("div", { class: "titre-page" }, h("h1", null, tr("Chauffeurs")), h("button", { class: "btn jaune", onclick: () => fenetreChauffeur(null) }, tr("+ Ajouter un chauffeur"))),
     h("p", { class: "muet petit", style: "margin-top:-6px" }, tr("Une seule fois par chauffeur : 1) l'enregistrer, 2) lui lire les conditions, 3) relier son téléphone. Ensuite, chaque départ se fait en un clic.")),
+    blocApplication(),
     liste);
 }
 
@@ -1389,9 +1416,10 @@ async function fenetreRelier(c, dejaRelie) {
     langueTel.addEventListener("change", dessiner);
     zone.replaceChildren(
       h("ol", { style: "padding-left:20px;margin-top:0" },
-        h("li", null, tr("Installez l'application « Suivi Chauffeur » sur son téléphone Android.")),
+        h("li", null, tr("Installez l'application « Suivi Chauffeur » sur son téléphone Android (lien en haut de la page Chauffeurs).")),
         h("li", null, tr("Ouvrez-la et touchez « 1. Relier au chauffeur ».")),
         h("li", null, tr("Scannez ce QR code, puis faites les étapes 2 à 7 de l'application (l'étape 6 protège l'application contre la désinstallation)."))),
+      h("div", { class: "msg info", style: "margin:8px 0" }, tr("Important : un nouveau QR code remplace le précédent. Scannez toujours le dernier QR code affiché.")),
       h("label", { for: "r-langue" }, tr("Langue du chauffeur (écran et voix du téléphone)")), langueTel,
       qr,
       h("p", { class: "muet petit" }, tr("Ce QR code est personnel. Ne le partagez pas : il permet d'envoyer des positions au nom de ce chauffeur.")),
