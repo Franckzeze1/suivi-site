@@ -308,6 +308,12 @@ const EN = {
 "Le retaper": "Type it again",
 "Nouveau mot de passe ": "New password ",
 "Livrée le": "Delivered on",
+"📲 Installer l'application": "📲 Install the app",
+"Installer Suivi Chargements sur ce téléphone": "Install Suivi Chargements on this phone",
+"Ajoutez l'application à l'écran d'accueil : elle s'ouvrira en plein écran, comme une vraie application.": "Add the app to your home screen: it will open full screen, like a real app.",
+"Sur iPhone : touchez le bouton Partager (le carré avec une flèche vers le haut) en bas de Safari, puis « Sur l'écran d'accueil », puis « Ajouter ».": "On iPhone: tap the Share button (the square with an up arrow) at the bottom of Safari, then \"Add to Home Screen\", then \"Add\".",
+"Sur Android : ouvrez le menu ⋮ de Chrome, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».": "On Android: open Chrome's ⋮ menu, then \"Install app\" or \"Add to Home screen\".",
+"Application": "App",
 "Le QR code de ce chauffeur n'a pas encore été scanné : le téléphone n'est pas connecté. Scannez le dernier QR code dans l'application Suivi Chauffeur.": "This driver's QR code has not been scanned yet: the phone is not connected. Scan the latest QR code in the Suivi Chauffeur app.",
 " (QR code pas encore scanné)": " (QR code not scanned yet)",
 "Application chauffeur (Android)": "Driver app (Android)",
@@ -364,7 +370,138 @@ const EN = {
 "Protégé": "Protected",
 "Non protégé": "Not protected",
 "Scannez ce QR code, puis faites les étapes 2 à 7 de l'application (l'étape 6 protège l'application contre la désinstallation).": "Scan this QR code, then do steps 2 to 7 in the app (step 6 protects the app against uninstalling).",
-"Langue du chauffeur (écran et voix du téléphone)": "Driver's language (phone screen and voice)"
+"Langue du chauffeur (écran et voix du téléphone)": "Driver's language (phone screen and voice)",
+"Votre abonnement a expiré : renouvelez-le dans l'onglet Abonnement pour enregistrer de nouveaux départs.": "Your subscription has expired: renew it in the Subscription tab to record new departures.",
+"Votre forfait ne permet pas de relier plus de téléphones. Passez au forfait supérieur dans l'onglet Abonnement.": "Your plan does not allow more phones. Upgrade in the Subscription tab.",
+"Indiquez la référence de la transaction (au moins 4 caractères).": "Enter the transaction reference (at least 4 characters).",
+"Cette référence de transaction a déjà été utilisée.": "This transaction reference has already been used.",
+"Durée invalide.": "Invalid duration.",
+"Forfait invalide.": "Invalid plan.",
+"Vous avez déjà plusieurs paiements en attente de vérification.": "You already have several payments awaiting verification.",
+"Ce paiement a déjà été traité.": "This payment has already been processed.",
+"Cette transaction n'envoie pas le montant exact demandé à la bonne adresse.": "This transaction does not send the exact requested amount to the right address.",
+"Cette transaction a déjà servi pour un autre paiement.": "This transaction has already been used for another payment.",
+"Cette transaction est antérieure à votre commande.": "This transaction is older than your order.",
+"Cette commande a expiré (24 h). Demandez un nouveau montant.": "This order has expired (24 h). Request a new amount.",
+"Valeur invalide.": "Invalid value.",
+"Les caractères < et > ne sont pas autorisés.": "The characters < and > are not allowed.",
+"Abonnements": "Subscriptions",
+"Abonnement": "Subscription",
+"Votre abonnement a expiré : vos marchandises ne sont plus visibles ici (le lien WhatsApp reste disponible).": "Your subscription has expired: your goods are no longer shown here (the WhatsApp link still works).",
+"Choisir un forfait": "Choose a plan",
+"Votre abonnement a expiré : les nouveaux départs et les nouveaux téléphones sont bloqués. Le suivi en cours continue.": "Your subscription has expired: new departures and new phones are blocked. Ongoing tracking continues.",
+"Essai gratuit jusqu'au ": "Free trial until ",
+"jours": "days",
+"Votre abonnement se termine le ": "Your subscription ends on ",
+"Votre abonnement": "Your subscription",
+"essai gratuit": "free trial",
+"Actif jusqu'au ": "Active until ",
+"Expiré": "Expired",
+"Téléphones reliés : ": "Linked phones: ",
+"illimité": "unlimited",
+"Il reste ": "Remaining: ",
+"à payer pour ": "to pay for ",
+"mois": "months",
+"Jusqu'à ": "Up to ",
+"téléphones de chauffeurs": "driver phones",
+"Téléphones illimités": "Unlimited phones",
+"Toutes vos marchandises en direct": "All your goods live",
+"Choisi": "Selected",
+"Ex. référence du reçu": "E.g. receipt reference",
+"J'ai payé, envoyer la référence": "I've paid, send the reference",
+"Envoi…": "Sending…",
+"Merci ! Votre paiement est en attente de vérification. Votre abonnement sera prolongé dès sa validation (en général dans la journée).": "Thank you! Your payment is awaiting verification. Your subscription will be extended once it is validated (usually within the day).",
+"Envoyez exactement ": "Send exactly ",
+" au numéro ": " to the number ",
+"Copiez la référence de la transaction indiquée dans le reçu (SMS ou application).": "Copy the transaction reference shown on the receipt (SMS or app).",
+"Collez-la ci-dessous et validez.": "Paste it below and submit.",
+"Référence de la transaction": "Transaction reference",
+"Préparation…": "Preparing…",
+"Obtenir le montant exact à payer": "Get the exact amount to pay",
+"Vérifier mon paiement": "Verify my payment",
+"Copié.": "Copied.",
+"Copier": "Copy",
+"Paiement reçu et vérifié. Votre abonnement est prolongé. Merci !": "Payment received and verified. Your subscription is extended. Thank you!",
+"Réseau : BNB Smart Chain (BEP-20) uniquement. Un envoi sur un autre réseau (TRC-20, ERC-20…) serait perdu.": "Network: BNB Smart Chain (BEP-20) only. Funds sent on another network (TRC-20, ERC-20…) would be lost.",
+"Montant exact": "Exact amount",
+"Adresse": "Address",
+"Valable": "Valid for",
+"24 heures": "24 hours",
+"Aucun paiement pour le moment.": "No payments yet.",
+"1. Choisissez votre forfait": "1. Choose your plan",
+"Durée": "Duration",
+"2. Payez": "2. Pay",
+"Le paiement en ligne n'est pas encore ouvert. Contactez l'administrateur pour payer.": "Online payment is not open yet. Contact the administrator to pay.",
+"Historique des paiements": "Payment history",
+"encaissé ce mois-ci": "collected this month",
+"encaissé au total": "collected in total",
+"abonnés payants": "paying subscribers",
+"en essai gratuit": "on free trial",
+"expirés": "expired",
+"référence": "reference",
+"Avez-vous bien reçu ce paiement dans votre application ": "Did you really receive this payment in your app ",
+"✓ Valider": "✓ Validate",
+"Raison du refus (visible par le client) :": "Reason for refusal (visible to the customer):",
+"Paiement non reçu": "Payment not received",
+"Refuser": "Refuse",
+"Aucun paiement à valider.": "No payments to validate.",
+"(client de ": "(customer of ",
+"(transitaire)": "(forwarder)",
+"téléphones": "phones",
+"jusqu'au ": "until ",
+"Encaisser / prolonger": "Collect / extend",
+"Essai": "Trial",
+"Actif": "Active",
+"Aucun abonné pour le moment.": "No subscribers yet.",
+"Numéro Wave qui reçoit les paiements": "Wave number receiving payments",
+"Numéro Orange Money qui reçoit les paiements": "Orange Money number receiving payments",
+"Durée de l'essai gratuit (jours)": "Free trial length (days)",
+"Réglages enregistrés.": "Settings saved.",
+"Moyens de paiement": "Payment methods",
+"Un moyen de paiement laissé vide n'est pas proposé aux abonnés.": "A payment method left empty is not offered to subscribers.",
+"Forfaits et prix (par mois)": "Plans and prices (per month)",
+"Prix": "Price",
+"Téléphones max": "Max phones",
+"Proposé": "Offered",
+"enregistré.": "saved.",
+"Paiements à valider": "Payments to validate",
+"Abonnés": "Subscribers",
+"Réglages": "Settings",
+"Ex. payé en espèces le 12/12": "E.g. paid in cash on 12/12",
+"Enregistrer le paiement": "Record the payment",
+"Pour un paiement reçu en main propre ou par virement : l'abonnement de ": "For a payment received in person or by transfer: the subscription of ",
+" est prolongé tout de suite.": " is extended immediately.",
+"Forfait": "Plan",
+"Note (facultatif)": "Note (optional)",
+"En attente": "Pending",
+"Validé": "Validated",
+"Refusé": "Refused",
+"transitaire": "forwarder",
+"client": "customer",
+"Espèces / virement": "Cash / transfer",
+"Carte Visa / Mastercard": "Visa / Mastercard card",
+"Ouvrez la page de paiement sécurisée et payez ": "Open the secure payment page and pay ",
+" avec votre carte Visa ou Mastercard (les cartes prépayées sont acceptées).": " with your Visa or Mastercard card (prepaid cards are accepted).",
+"Ouvrir la page de paiement par carte": "Open the card payment page",
+"Copiez la référence du paiement indiquée à la fin (ou dans l'e-mail de confirmation).": "Copy the payment reference shown at the end (or in the confirmation e-mail).",
+"Vos numéros de carte sont saisis uniquement sur la page du prestataire de paiement : ce site ne les voit jamais.": "Your card numbers are entered only on the payment provider's page: this site never sees them.",
+"Lien de paiement par carte Visa / Mastercard": "Visa / Mastercard card payment link",
+"Le lien « https://… » de votre page de paiement chez un prestataire (PayDunya, CinetPay, PayTech…). Laissez vide tant que vous n'en avez pas.": "The “https://…” link of your payment page at a provider (PayDunya, CinetPay, PayTech…). Leave empty until you have one.",
+"Le lien doit commencer par https:// (sans espace).": "The link must start with https:// (no spaces).",
+"Ce moyen de paiement n'est pas disponible.": "This payment method is not available.",
+"Sur le téléphone Android du chauffeur, scannez ce QR code avec l'appareil photo (ou ouvrez le lien reçu par WhatsApp).": "On the driver's Android phone, scan this QR code with the camera (or open the link received by WhatsApp).",
+"Le fichier « suivi-chauffeur.apk » se télécharge. Ouvrez-le.": "The file “suivi-chauffeur.apk” downloads. Open it.",
+"Si Android le demande, autorisez l'installation depuis cette source (« Paramètres » → autoriser), puis revenez en arrière.": "If Android asks, allow installation from this source (“Settings” → allow), then go back.",
+"Touchez « Installer ». Si un avertissement de sécurité s'affiche, touchez « Installer quand même ».": "Tap “Install”. If a security warning appears, tap “Install anyway”.",
+"Ouvrez l'application, puis reliez-la au chauffeur : page Chauffeurs → « Relier son téléphone ».": "Open the app, then link it to the driver: Drivers page → “Link their phone”.",
+"Installer l'application Suivi Chauffeur": "Install the Suivi Chauffeur app",
+"Le chauffeur scanne ce QR code avec l'appareil photo de son téléphone pour télécharger l'application.": "The driver scans this QR code with their phone camera to download the app.",
+"L'application « Suivi Chauffeur » s'installe sur le téléphone Android de chaque chauffeur. Elle envoie la position du camion pendant les missions. Elle est gratuite et incluse dans votre abonnement.": "The “Suivi Chauffeur” app is installed on each driver's Android phone. It sends the truck's position during missions. It is free and included in your subscription.",
+"À scanner avec le téléphone du chauffeur": "Scan with the driver's phone",
+"Partager sur WhatsApp": "Share on WhatsApp",
+"Android uniquement (version 7 ou plus récente). Les iPhone ne sont pas pris en charge.": "Android only (version 7 or later). iPhones are not supported.",
+"Installez l'application « Suivi Chauffeur » sur son téléphone Android. ": "Install the “Suivi Chauffeur” app on their Android phone. ",
+"Afficher le QR d'installation": "Show the install QR code",
 };
 function choisirLangue() {
   const p = new URLSearchParams(location.search).get("l");
@@ -539,6 +676,18 @@ const MESSAGES = {
   non_connecte: tr("Votre session a expiré. Reconnectez-vous."),
   consentement_requis: tr("Le chauffeur doit d'abord accepter les conditions de suivi."),
   telephone_non_relie: tr("Le téléphone de ce chauffeur n'est pas encore relié."),
+  abonnement_expire: tr("Votre abonnement a expiré : renouvelez-le dans l'onglet Abonnement pour enregistrer de nouveaux départs."),
+  limite_forfait: tr("Votre forfait ne permet pas de relier plus de téléphones. Passez au forfait supérieur dans l'onglet Abonnement."),
+  reference_requise: tr("Indiquez la référence de la transaction (au moins 4 caractères)."),
+  paiements_reference_unique: tr("Cette référence de transaction a déjà été utilisée."),
+  duree_invalide: tr("Durée invalide."),
+  forfait_invalide: tr("Forfait invalide."),
+  trop_de_paiements_en_attente: tr("Vous avez déjà plusieurs paiements en attente de vérification."),
+  paiement_deja_traite: tr("Ce paiement a déjà été traité."),
+  lien_invalide: tr("Le lien doit commencer par https:// (sans espace)."),
+  moyen_invalide: tr("Ce moyen de paiement n'est pas disponible."),
+  valeur_invalide: tr("Valeur invalide."),
+  sans_html: tr("Les caractères < et > ne sont pas autorisés."),
   telephone_jamais_connecte: tr("Le QR code de ce chauffeur n'a pas encore été scanné : le téléphone n'est pas connecté. Scannez le dernier QR code dans l'application Suivi Chauffeur."),
   telephone_non_protege: tr("Le téléphone de ce chauffeur n'est pas protégé contre la désinstallation. Faites l'étape 6 dans l'application Suivi Chauffeur."),
   chauffeur_introuvable: tr("Chauffeur introuvable."),
@@ -626,6 +775,37 @@ function repere(classe) {
 const iconeVille = type => L.divIcon({ className: "", html: '<div class="ville ' + type + '"></div>', iconSize: [16, 16], iconAnchor: [8, 8] });
 const iconeDepart = () => L.divIcon({ className: "", html: '<div class="point-depart"></div>', iconSize: [14, 14], iconAnchor: [7, 7] });
 
+// ───────────────────────── Application installable (Android, iPhone, ordinateur) ─────────────────────────
+let invitationInstall = null;
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => { /* site utilisable sans */ }); });
+}
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); invitationInstall = e;
+  document.querySelectorAll(".bouton-installer").forEach(b => b.classList.remove("cache"));
+});
+window.addEventListener("appinstalled", () => { invitationInstall = null; document.querySelectorAll(".bloc-installer").forEach(b => b.remove()); });
+const estInstallee = () => window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+const estIphone = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+// Bloc « Installer l'application » : bouton direct sur Android/ordinateur, explication sur iPhone. Rien si déjà installée.
+function blocInstallation(compact) {
+  if (estInstallee()) return null;
+  const aide = h("p", { class: "muet petit", style: "margin:6px 0 0" },
+    estIphone() ? tr("Sur iPhone : touchez le bouton Partager (le carré avec une flèche vers le haut) en bas de Safari, puis « Sur l'écran d'accueil », puis « Ajouter ».")
+      : tr("Sur Android : ouvrez le menu ⋮ de Chrome, puis « Installer l'application » ou « Ajouter à l'écran d'accueil »."));
+  const bouton = h("button", { type: "button", class: "btn jaune petit bouton-installer" + (invitationInstall ? "" : " cache"), onclick: async () => {
+    if (!invitationInstall) return;
+    invitationInstall.prompt();
+    try { await invitationInstall.userChoice; } catch { /* refus */ }
+    invitationInstall = null;
+  } }, tr("📲 Installer l'application"));
+  return h("div", { class: (compact ? "" : "bloc ") + "bloc-installer", style: compact ? "margin-top:18px;padding-top:14px;border-top:1px solid var(--ligne)" : "" },
+    h("h3", null, tr("Installer Suivi Chargements sur ce téléphone")),
+    h("p", { class: "muet petit", style: "margin:6px 0 0" }, tr("Ajoutez l'application à l'écran d'accueil : elle s'ouvrira en plein écran, comme une vraie application.")),
+    estIphone() ? null : h("div", { class: "btns", style: "margin-top:10px" }, bouton),
+    aide);
+}
+
 // ───────────────────────── Démarrage ─────────────────────────
 async function demarrer() {
   const jetonPublic = new URLSearchParams(location.search).get("s");
@@ -654,6 +834,7 @@ async function chargerProfil() {
     const { data: e } = await sb.from("entreprises").select("*").eq("id", p.entreprise_id).maybeSingle();
     etat.entreprise = e;
   }
+  await chargerAbonnement();
   window.onhashchange = router;
   if (!location.hash) location.hash = accueilDuRole();
   else router();
@@ -692,7 +873,7 @@ async function afficherConnexion(avertissement) {
         h("div", { style: "display:flex;justify-content:space-between;align-items:flex-start;gap:10px" }, logo(true), boutonLangue(true)),
         h("p", { class: "muet", style: "margin:6px 0 4px" }, tr("Suivi en direct des marchandises au départ du port de Dakar.")),
         avertissement ? h("div", { class: "msg err" }, avertissement) : null,
-        form, zonePremier)));
+        form, zonePremier, blocInstallation(true))));
 
   // Premier lancement : création du compte administrateur
   try {
@@ -735,9 +916,9 @@ function logo(sombre) {
 
 // ───────────────────────── Habillage et navigation ─────────────────────────
 const MENUS = {
-  admin: [["#/carte", tr("Carte")], ["#/dossiers", tr("Marchandises")], ["#/transitaires", tr("Transitaires")], ["#/telephones", tr("Téléphones")], ["#/compte", tr("Mon compte")]],
-  transitaire: [["#/carte", tr("Carte")], ["#/depart", tr("Nouveau départ")], ["#/dossiers", tr("Marchandises")], ["#/chauffeurs", tr("Chauffeurs")], ["#/clients", tr("Clients")], ["#/compte", tr("Mon compte")]],
-  client: [["#/marchandises", tr("Mes marchandises")], ["#/compte", tr("Mon compte")]],
+  admin: [["#/carte", tr("Carte")], ["#/dossiers", tr("Marchandises")], ["#/transitaires", tr("Transitaires")], ["#/abonnements", tr("Abonnements")], ["#/telephones", tr("Téléphones")], ["#/compte", tr("Mon compte")]],
+  transitaire: [["#/carte", tr("Carte")], ["#/depart", tr("Nouveau départ")], ["#/dossiers", tr("Marchandises")], ["#/chauffeurs", tr("Chauffeurs")], ["#/clients", tr("Clients")], ["#/abonnement", tr("Abonnement")], ["#/compte", tr("Mon compte")]],
+  client: [["#/marchandises", tr("Mes marchandises")], ["#/abonnement", tr("Abonnement")], ["#/compte", tr("Mon compte")]],
 };
 const NOM_ESPACE = { admin: tr("Mon espace · Administrateur"), transitaire: tr("Espace transitaire"), client: tr("Espace client") };
 
@@ -751,7 +932,7 @@ function habillage(contenu) {
         h("div", { class: "espace" }, h("span", { class: "pastille", title: NOM_ESPACE[p.role] }, sousTitre || NOM_ESPACE[p.role]), boutonLangue())),
       h("nav", { class: "onglets" }, MENUS[p.role].map(([href, txt]) =>
         h("a", { href, class: href === actuel || (href === "#/dossiers" && actuel === "#/dossier") || (href === "#/marchandises" && actuel === "#/dossier") ? "actif" : "" }, txt)))),
-    h("main", null, contenu),
+    h("main", null, bandeauAbonnement(), contenu),
     h("div", { class: "pied" }, NOM_ESPACE[p.role]));
   const actif = document.querySelector(".onglets a.actif");
   if (actif) actif.scrollIntoView({ inline: "center", block: "nearest" });
@@ -763,9 +944,9 @@ function router() {
   const [page, arg] = location.hash.slice(2).split("/");
   const role = etat.profil.role;
   const pages = {
-    admin: { carte: pageCarte, dossiers: pageDossiers, dossier: pageDossier, transitaires: pageTransitaires, telephones: pageTelephones, compte: pageCompte },
-    transitaire: { carte: pageCarte, depart: pageDepart, dossiers: pageDossiers, dossier: pageDossier, chauffeurs: pageChauffeurs, clients: pageClients, compte: pageCompte },
-    client: { marchandises: pageDossiers, dossier: pageDossier, compte: pageCompte },
+    admin: { carte: pageCarte, dossiers: pageDossiers, dossier: pageDossier, transitaires: pageTransitaires, abonnements: pageAbonnementsAdmin, telephones: pageTelephones, compte: pageCompte },
+    transitaire: { carte: pageCarte, depart: pageDepart, dossiers: pageDossiers, dossier: pageDossier, chauffeurs: pageChauffeurs, clients: pageClients, abonnement: pageAbonnement, compte: pageCompte },
+    client: { marchandises: pageDossiers, dossier: pageDossier, abonnement: pageAbonnement, compte: pageCompte },
   }[role];
   const f = pages[page];
   if (!f) { location.hash = accueilDuRole(); return; }
@@ -793,7 +974,7 @@ function alertesTelephone(t) {
   if (t.protege === false) a.push(tr("Protection retirée"));
   if (t.etat_app === "gps_coupe") a.push(tr("Localisation coupée"));
   const contact = t.contact || t.dernier_contact;
-  if (contact && (Date.now() - new Date(contact)) / 60000 > 120) a.push(tr("Téléphone muet depuis ") + duree(contact));
+  if (contact && (Date.now() - new Date(contact)) / 60000 > 60) a.push(tr("Téléphone muet depuis ") + duree(contact));
   return a;
 }
 
@@ -900,6 +1081,12 @@ async function pageCarte(zone) {
 // ───────────────────────── Liste des marchandises (recherche faite par le serveur) ─────────────────────────
 async function pageDossiers(zone) {
   const role = etat.profil.role;
+  if (role === "client" && etat.abonnement && !etat.abonnement.actif) {
+    zone.replaceChildren(h("h1", null, tr("Mes marchandises")), h("div", { class: "bloc", style: "margin-top:14px" },
+      h("p", { style: "margin-top:0" }, tr("Votre abonnement a expiré : vos marchandises ne sont plus visibles ici (le lien WhatsApp reste disponible).")),
+      h("a", { class: "btn jaune", href: "#/abonnement" }, tr("Choisir un forfait"))));
+    return;
+  }
   const [entreprises, clients] = await Promise.all([
     role === "admin" ? sb.from("entreprises").select("id,nom").order("nom") : Promise.resolve({ data: [] }),
     role === "transitaire" ? sb.from("clients").select("id,nom") : Promise.resolve({ data: [] }),
@@ -1010,7 +1197,7 @@ function alertesFiche(d, t) {
     ? tr("⚠ Le chauffeur a retiré la protection de l'application le ") + fmtDate(t.protection_retiree_le) + tr(" : il peut maintenant la désinstaller. Appelez-le.")
     : tr("⚠ Le téléphone n'est pas protégé contre la désinstallation."));
   if (t.etat_app === "gps_coupe") lignes.push(tr("⚠ La localisation est coupée sur le téléphone du chauffeur. Appelez-le."));
-  if (t.dernier_contact && (Date.now() - new Date(t.dernier_contact)) / 60000 > 120)
+  if (t.dernier_contact && (Date.now() - new Date(t.dernier_contact)) / 60000 > 60)
     lignes.push(tr("⚠ Le téléphone ne répond plus depuis ") + duree(t.dernier_contact) + tr(" : il est peut-être éteint, sans réseau, ou l'application a été désinstallée. Appelez le chauffeur."));
   return lignes.length ? h("div", { class: "msg err", style: "margin:0 0 14px" }, lignes.map((l, i) => [i ? h("br") : null, l])) : null;
 }
@@ -1082,8 +1269,8 @@ function vueSuivi(d, pts, { retour, actions, telephone, voirClient, confirmer } 
   const vArr = d.arrivee_lat != null ? { lat: d.arrivee_lat, lng: d.arrivee_lng } : trouverVille(d.arrivee, d.pays_arrivee);
   function villes() {
     if (vArr && !d.fin) L.circle([vArr.lat, vArr.lng], { radius: d.rayon_m || 5000, color: "#b3541e", weight: 1.5, dashArray: "4 6", fillOpacity: .06 }).addTo(couche);
-    if (vDep) L.marker([vDep.lat, vDep.lng], { icon: iconeVille("dep") }).addTo(couche).bindTooltip(tr("Départ : ") + (d.depart || DEPART_DEFAUT), { permanent: true, direction: "top", offset: [0, -8], className: "etiquette-ville" });
-    if (vArr) L.marker([vArr.lat, vArr.lng], { icon: iconeVille("arr") }).addTo(couche).bindTooltip(tr("Arrivée : ") + d.arrivee, { permanent: true, direction: "top", offset: [0, -8], className: "etiquette-ville" });
+    if (vDep) L.marker([vDep.lat, vDep.lng], { icon: iconeVille("dep") }).addTo(couche).bindTooltip(h("span", null, tr("Départ : ") + (d.depart || DEPART_DEFAUT)), { permanent: true, direction: "top", offset: [0, -8], className: "etiquette-ville" });
+    if (vArr) L.marker([vArr.lat, vArr.lng], { icon: iconeVille("arr") }).addTo(couche).bindTooltip(h("span", null, tr("Arrivée : ") + d.arrivee), { permanent: true, direction: "top", offset: [0, -8], className: "etiquette-ville" });
   }
   function maj(points) {
     couche.clearLayers();
@@ -1265,16 +1452,40 @@ async function pageDepart(zone) {
 // ───────────────────────── Transitaire : chauffeurs ─────────────────────────
 // Le fichier de l'application est publié à côté du site (suivi-chauffeur.apk)
 const LIEN_APK = new URL("suivi-chauffeur.apk", location.origin + location.pathname).toString();
+function qrApplication(taille) {
+  const qr = h("div", { class: "qr" });
+  try { new QRCode(qr, { text: LIEN_APK, width: taille, height: taille, correctLevel: QRCode.CorrectLevel.M }); } catch { return null; }
+  return qr;
+}
+function etapesInstallation() {
+  return h("ol", { style: "padding-left:20px;margin:8px 0" },
+    h("li", null, tr("Sur le téléphone Android du chauffeur, scannez ce QR code avec l'appareil photo (ou ouvrez le lien reçu par WhatsApp).")),
+    h("li", null, tr("Le fichier « suivi-chauffeur.apk » se télécharge. Ouvrez-le.")),
+    h("li", null, tr("Si Android le demande, autorisez l'installation depuis cette source (« Paramètres » → autoriser), puis revenez en arrière.")),
+    h("li", null, tr("Touchez « Installer ». Si un avertissement de sécurité s'affiche, touchez « Installer quand même ».")),
+    h("li", null, tr("Ouvrez l'application, puis reliez-la au chauffeur : page Chauffeurs → « Relier son téléphone ».")));
+}
+function fenetreInstallation() {
+  fenetre(tr("Installer l'application Suivi Chauffeur"), h("div", null,
+    h("p", { class: "muet petit", style: "margin-top:0" }, tr("Le chauffeur scanne ce QR code avec l'appareil photo de son téléphone pour télécharger l'application.")),
+    qrApplication(220), etapesInstallation()));
+}
 function blocApplication() {
   const msg = h("div");
+  const qr = qrApplication(150);
   return h("div", { class: "bloc" },
     h("h3", null, "📱 " + tr("Application chauffeur (Android)")),
-    h("p", { class: "muet petit", style: "margin:6px 0 0" }, tr("Envoyez ce lien au chauffeur par WhatsApp : il l'ouvre sur son téléphone et installe l'application. Si Android affiche un avertissement, touchez « Installer quand même ».")),
+    h("p", { class: "muet petit", style: "margin:6px 0 0" }, tr("L'application « Suivi Chauffeur » s'installe sur le téléphone Android de chaque chauffeur. Elle envoie la position du camion pendant les missions. Elle est gratuite et incluse dans votre abonnement.")),
+    h("div", { style: "display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin-top:8px" },
+      qr ? h("div", { style: "text-align:center" }, qr, h("div", { class: "muet petit" }, tr("À scanner avec le téléphone du chauffeur"))) : null,
+      h("div", { style: "flex:1;min-width:240px" }, etapesInstallation())),
     h("div", { class: "btns" },
       h("a", { class: "btn second petit", href: LIEN_APK, download: "suivi-chauffeur.apk" }, tr("Télécharger l'application")),
       h("button", { class: "btn second petit", onclick: async () => {
         try { await navigator.clipboard.writeText(LIEN_APK); message(msg, "ok", tr("Lien copié.")); } catch { message(msg, "info", LIEN_APK); }
-      } }, tr("Copier le lien"))), msg);
+      } }, tr("Copier le lien")),
+      h("a", { class: "btn second petit", href: "https://wa.me/?text=" + encodeURIComponent(tr("Installe l'application Suivi Chauffeur sur ton téléphone avec ce lien : ") + LIEN_APK), target: "_blank", rel: "noopener" }, tr("Partager sur WhatsApp"))),
+    h("p", { class: "muet petit" }, tr("Android uniquement (version 7 ou plus récente). Les iPhone ne sont pas pris en charge.")), msg);
 }
 async function pageChauffeurs(zone) {
   const [{ data: chauffeurs, error }, { data: telephones }] = await Promise.all([
@@ -1416,7 +1627,8 @@ async function fenetreRelier(c, dejaRelie) {
     langueTel.addEventListener("change", dessiner);
     zone.replaceChildren(
       h("ol", { style: "padding-left:20px;margin-top:0" },
-        h("li", null, tr("Installez l'application « Suivi Chauffeur » sur son téléphone Android (lien en haut de la page Chauffeurs).")),
+        h("li", null, tr("Installez l'application « Suivi Chauffeur » sur son téléphone Android. "),
+          h("button", { type: "button", class: "btn second petit", onclick: () => fenetreInstallation() }, tr("Afficher le QR d'installation"))),
         h("li", null, tr("Ouvrez-la et touchez « 1. Relier au chauffeur ».")),
         h("li", null, tr("Scannez ce QR code, puis faites les étapes 2 à 7 de l'application (l'étape 6 protège l'application contre la désinstallation)."))),
       h("div", { class: "msg info", style: "margin:8px 0" }, tr("Important : un nouveau QR code remplace le précédent. Scannez toujours le dernier QR code affiché.")),
@@ -1640,6 +1852,274 @@ async function pageTelephones(zone) {
   await charger();
 }
 
+// ───────────────────────── Abonnements ─────────────────────────
+const fcfa = n => Math.round(Number(n || 0)).toLocaleString(LOCALE) + " FCFA";
+const NOMS_MOYENS = { wave: "Wave", orange_money: "Orange Money", carte: "Carte Visa / Mastercard", especes: "Espèces / virement", usdt: "USDT" };
+const STATUTS_PAIEMENT = { en_attente: ["etq alerte", "En attente"], valide: ["etq ok", "Validé"], refuse: ["etq rouge", "Refusé"], expire: ["etq gris", "Expiré"] };
+const valeurParam = v => (v === null || v === undefined) ? "" : String(v);
+
+async function appelFonction(nom, donnees = {}) {
+  const { data: s } = await sb.auth.getSession();
+  const r = await fetch(SB_URL + "/functions/v1/" + nom, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: "Bearer " + (s?.session?.access_token || SB_CLE), apikey: SB_CLE },
+    body: JSON.stringify(donnees),
+  });
+  let j = {};
+  try { j = await r.json(); } catch { /* réponse vide */ }
+  if (!r.ok || j.ok === false) throw new Error(j.erreur || ("http_" + r.status));
+  return j;
+}
+
+async function chargerAbonnement() {
+  if (!["transitaire", "client"].includes(etat.profil?.role)) { etat.abonnement = null; return null; }
+  try { etat.abonnement = await rpc("mon_abonnement"); } catch { etat.abonnement = null; }
+  return etat.abonnement;
+}
+
+// Bandeau en haut des pages : essai, échéance proche, abonnement expiré
+function bandeauAbonnement() {
+  const a = etat.abonnement;
+  if (!a || location.hash.startsWith("#/abonnement")) return null;
+  const jours = a.expire_le ? Math.ceil((new Date(a.expire_le) - Date.now()) / 86400000) : 0;
+  const lien = h("a", { href: "#/abonnement", class: "btn petit jaune", style: "margin-left:8px" }, tr("Choisir un forfait"));
+  if (!a.actif) return h("div", { class: "msg err", style: "margin:0 0 14px" },
+    etat.profil.role === "client" ? tr("Votre abonnement a expiré : vos marchandises ne sont plus visibles ici (le lien WhatsApp reste disponible).")
+      : tr("Votre abonnement a expiré : les nouveaux départs et les nouveaux téléphones sont bloqués. Le suivi en cours continue."), " ", lien);
+  if (a.essai) return h("div", { class: "msg info", style: "margin:0 0 14px" }, tr("Essai gratuit jusqu'au ") + fmtDate(a.expire_le) + " (" + jours + " " + tr("jours") + ").", " ", lien);
+  if (jours <= 5) return h("div", { class: "msg info", style: "margin:0 0 14px" }, tr("Votre abonnement se termine le ") + fmtDate(a.expire_le) + ".", " ", lien);
+  return null;
+}
+
+async function pageAbonnement(zone) {
+  const a = await chargerAbonnement();
+  if (!a) throw new Error("interdit");
+  const role = etat.profil.role;
+  const moyens = a.moyens || {};
+  const forfaits = a.forfaits || [];
+  const jours = a.expire_le ? Math.ceil((new Date(a.expire_le) - Date.now()) / 86400000) : 0;
+  const actuel = forfaits.find(f => f.code === a.forfait);
+
+  // ── État actuel
+  const etatBloc = h("div", { class: "bloc" },
+    h("div", { class: "titre-page", style: "margin:0" },
+      h("div", null, h("h2", null, tr("Votre abonnement")),
+        h("div", { class: "muet petit" }, (actuel ? actuel.nom : a.forfait || "—") + (a.essai ? " · " + tr("essai gratuit") : ""))),
+      a.actif ? h("span", { class: "etq ok" }, tr("Actif jusqu'au ") + fmtDate(a.expire_le)) : h("span", { class: "etq rouge" }, tr("Expiré"))),
+    role === "transitaire" ? h("p", { class: "muet petit", style: "margin:10px 0 0" },
+      tr("Téléphones reliés : ") + (a.telephones ?? 0) + (actuel?.max_telephones ? " / " + actuel.max_telephones : " / " + tr("illimité"))) : null,
+    a.actif && jours <= 5 ? h("p", { class: "petit", style: "margin:6px 0 0" }, tr("Il reste ") + jours + " " + tr("jours") + ".") : null);
+
+  // ── Choix du forfait et de la durée
+  let choix = forfaits.find(f => f.code === a.forfait) || forfaits[0];
+  const duree = h("select", { id: "ab-duree" }, [1, 3, 6, 12].map(n => h("option", { value: n }, n + " " + tr(n > 1 ? "mois" : "mois"))));
+  const total = h("div", { class: "chiffre", style: "margin-top:12px" });
+  const cartes = h("div", { class: "grille g3" });
+  function majTotal() {
+    const n = Number(duree.value);
+    total.replaceChildren(h("b", null, fcfa((choix?.prix_fcfa || 0) * n)), tr("à payer pour ") + n + " " + tr("mois") + " · " + (choix?.nom || ""));
+  }
+  function dessinerCartes() {
+    cartes.replaceChildren(...forfaits.map(f => h("button", { type: "button", class: "bloc", style: "text-align:left;cursor:pointer;margin:0;" + (f.code === choix?.code ? "border:2px solid var(--marque-2)" : ""),
+      onclick: () => { choix = f; dessinerCartes(); majTotal(); } },
+      h("h3", null, f.nom),
+      h("div", { style: "font-size:1.4rem;font-weight:700;color:var(--marque);margin:6px 0" }, fcfa(f.prix_fcfa), h("span", { class: "muet petit" }, " / " + tr("mois"))),
+      role === "transitaire" ? h("div", { class: "muet petit" }, f.max_telephones ? tr("Jusqu'à ") + f.max_telephones + " " + tr("téléphones de chauffeurs") : tr("Téléphones illimités")) : h("div", { class: "muet petit" }, tr("Toutes vos marchandises en direct")),
+      f.code === choix?.code ? h("div", { class: "etq ok", style: "margin-top:8px" }, tr("Choisi")) : null)));
+  }
+  duree.addEventListener("change", majTotal);
+  dessinerCartes(); majTotal();
+
+  // ── Paiement
+  const zonePaiement = h("div");
+  const msg = h("div");
+  const disponibles = [
+    valeurParam(moyens.wave) && ["wave", "Wave"],
+    valeurParam(moyens.orange_money) && ["orange_money", "Orange Money"],
+    /^https:\/\//.test(valeurParam(moyens.carte)) && ["carte", tr("Carte Visa / Mastercard")],
+  ].filter(Boolean);
+  const boutons = h("div", { class: "btns", style: "margin-top:0" }, disponibles.map(([code, nom]) =>
+    h("button", { type: "button", class: "btn second", onclick: () => afficherMoyen(code) }, nom)));
+
+  function afficherMoyen(code) {
+    message(msg, "", "");
+    const montant = h("b", null, fcfa((choix?.prix_fcfa || 0) * Number(duree.value)));
+    const ref = h("input", { type: "text", id: "ab-ref", placeholder: tr("Ex. référence du reçu"), autocomplete: "off" });
+    const btn = h("button", { class: "btn jaune", type: "submit" }, tr("J'ai payé, envoyer la référence"));
+    let etapes;
+    if (code === "carte") {
+      const lien = valeurParam(moyens.carte);
+      etapes = h("ol", { style: "padding-left:20px" },
+        h("li", null, tr("Ouvrez la page de paiement sécurisée et payez "), montant, tr(" avec votre carte Visa ou Mastercard (les cartes prépayées sont acceptées)."),
+          h("div", { style: "margin-top:8px" }, h("a", { class: "btn second", href: lien, target: "_blank", rel: "noopener noreferrer" }, tr("Ouvrir la page de paiement par carte")))),
+        h("li", null, tr("Copiez la référence du paiement indiquée à la fin (ou dans l'e-mail de confirmation).")),
+        h("li", null, tr("Collez-la ci-dessous et validez.")));
+    } else {
+      const numero = valeurParam(code === "wave" ? moyens.wave : moyens.orange_money);
+      etapes = h("ol", { style: "padding-left:20px" },
+        h("li", null, tr("Envoyez exactement "), montant, tr(" au numéro "), h("b", null, numero), " (" + NOMS_MOYENS[code] + ")."),
+        h("li", null, tr("Copiez la référence de la transaction indiquée dans le reçu (SMS ou application).")),
+        h("li", null, tr("Collez-la ci-dessous et validez.")));
+    }
+    zonePaiement.replaceChildren(h("form", { class: "bloc", onsubmit: async e => {
+      e.preventDefault();
+      btn.disabled = true; message(msg, "info", tr("Envoi…"));
+      try {
+        await rpc("creer_paiement", { p: { forfait: choix.code, mois: Number(duree.value), moyen: code, reference: ref.value } });
+        message(msg, "ok", tr("Merci ! Votre paiement est en attente de vérification. Votre abonnement sera prolongé dès sa validation (en général dans la journée)."));
+        setTimeout(() => router(), 2500);
+      } catch (err) { btn.disabled = false; message(msg, "err", texteErreur(err)); }
+    } },
+      h("h3", null, tr(NOMS_MOYENS[code])),
+      code === "carte" ? h("p", { class: "muet petit" }, tr("Vos numéros de carte sont saisis uniquement sur la page du prestataire de paiement : ce site ne les voit jamais.")) : null,
+      etapes,
+      h("label", { for: "ab-ref" }, tr("Référence de la transaction")), ref,
+      h("div", { class: "btns" }, btn), msg));
+  }
+
+  // ── Historique
+  const histo = h("div", { class: "liste" }, (a.paiements || []).map(p => {
+    const [cls, lib] = STATUTS_PAIEMENT[p.statut] || ["etq gris", p.statut];
+    return h("div", { class: "ligne" },
+      h("div", { class: "corps" },
+        h("div", { class: "t" }, fcfa(p.montant_fcfa) + " · " + p.mois + " " + tr("mois") + " · " + (forfaits.find(f => f.code === p.forfait)?.nom || p.forfait)),
+        h("div", { class: "muet petit" }, tr(NOMS_MOYENS[p.moyen] || p.moyen) +
+          (p.reference ? " · " + p.reference : "") + " · " + fmtDate(p.cree_le)),
+        p.note ? h("div", { class: "muet petit" }, p.note) : null),
+      h("span", { class: cls }, tr(lib)));
+  }));
+  if (!(a.paiements || []).length) histo.append(h("div", { class: "vide" }, tr("Aucun paiement pour le moment.")));
+
+  zone.replaceChildren(
+    h("div", { class: "titre-page" }, h("h1", null, tr("Abonnement"))),
+    etatBloc,
+    h("h2", { style: "margin:18px 0 10px" }, tr("1. Choisissez votre forfait")), cartes,
+    h("div", { class: "grille g2", style: "margin-top:12px;align-items:end" },
+      h("div", null, h("label", { for: "ab-duree" }, tr("Durée")), duree), total),
+    h("h2", { style: "margin:18px 0 10px" }, tr("2. Payez")),
+    disponibles.length ? boutons : h("div", { class: "msg info" }, tr("Le paiement en ligne n'est pas encore ouvert. Contactez l'administrateur pour payer.")),
+    zonePaiement,
+    h("h2", { style: "margin:18px 0 10px" }, tr("Historique des paiements")), histo);
+}
+
+// ── Administrateur : abonnements, paiements à valider, prix et réglages
+async function pageAbonnementsAdmin(zone) {
+  const [donnees, parametres, { data: forfaits }] = await Promise.all([rpc("liste_abonnements"), rpc("lire_parametres"), sb.from("forfaits").select("*").order("cible").order("ordre")]);
+  const abos = donnees.abonnements || [];
+  const actifs = abos.filter(x => new Date(x.expire_le) > Date.now());
+  const msg = h("div");
+
+  const chiffres = h("div", { class: "chiffres" },
+    h("div", { class: "chiffre" }, h("b", null, fcfa(donnees.revenus_mois)), tr("encaissé ce mois-ci")),
+    h("div", { class: "chiffre" }, h("b", null, fcfa(donnees.revenus_total)), tr("encaissé au total")),
+    h("div", { class: "chiffre" }, h("b", null, String(actifs.filter(x => !x.essai).length)), tr("abonnés payants")),
+    h("div", { class: "chiffre" }, h("b", null, String(actifs.filter(x => x.essai).length)), tr("en essai gratuit")),
+    h("div", { class: "chiffre" }, h("b", null, String(abos.length - actifs.length)), tr("expirés")));
+
+  // Paiements à valider
+  const attente = h("div", { class: "liste" }, (donnees.en_attente || []).map(p => h("div", { class: "ligne" },
+    h("div", { class: "corps" },
+      h("div", { class: "t" }, p.nom + " · " + fcfa(p.montant_fcfa)),
+      h("div", { class: "muet petit" }, tr(NOMS_MOYENS[p.moyen] || p.moyen) + " · " + tr("référence") + " " + (p.reference || "—") + " · " + p.mois + " " + tr("mois") + " · " + fmtDate(p.cree_le)),
+      h("div", { class: "actions" },
+        h("button", { class: "btn petit vert", onclick: async ev => {
+          if (!confirm(tr("Avez-vous bien reçu ce paiement dans votre application ") + (NOMS_MOYENS[p.moyen] || "") + " ?")) return;
+          ev.target.disabled = true;
+          try { await rpc("traiter_paiement", { p_id: p.id, p_accepter: true, p_note: null }); router(); } catch (err) { ev.target.disabled = false; message(msg, "err", texteErreur(err)); }
+        } }, tr("✓ Valider")),
+        h("button", { class: "btn petit rouge", onclick: async ev => {
+          const note = prompt(tr("Raison du refus (visible par le client) :"), tr("Paiement non reçu"));
+          if (note === null) return;
+          ev.target.disabled = true;
+          try { await rpc("traiter_paiement", { p_id: p.id, p_accepter: false, p_note: note.replace(/[<>]/g, "") }); router(); } catch (err) { ev.target.disabled = false; message(msg, "err", texteErreur(err)); }
+        } }, tr("Refuser")))))));
+  if (!(donnees.en_attente || []).length) attente.append(h("div", { class: "vide bloc" }, tr("Aucun paiement à valider.")));
+
+  // Abonnés
+  const liste = h("div", { class: "liste" }, abos.map(x => {
+    const actif = new Date(x.expire_le) > Date.now();
+    const f = (forfaits || []).find(y => y.code === x.forfait);
+    return h("div", { class: "ligne" },
+      h("div", { class: "icone-rond", style: x.client_id ? "background:#f6ecd0;color:#8a6510" : "" }, (x.nom || "?").slice(0, 1).toUpperCase()),
+      h("div", { class: "corps" },
+        h("div", { class: "t" }, x.nom || "—", " ", h("span", { class: "muet petit" }, x.client_id ? tr("(client de ") + (x.entreprise_du_client || "?") + ")" : tr("(transitaire)"))),
+        h("div", { class: "muet petit" }, (f?.nom || x.forfait) + (x.telephones != null ? " · " + x.telephones + " " + tr("téléphones") : "") + " · " + tr("jusqu'au ") + fmtDate(x.expire_le)),
+        h("div", { class: "actions" }, h("button", { class: "btn petit second", onclick: () => fenetreEncaisser(x, forfaits || []) }, tr("Encaisser / prolonger")))),
+      x.essai && actif ? h("span", { class: "etq arrivee" }, tr("Essai")) : actif ? h("span", { class: "etq ok" }, tr("Actif")) : h("span", { class: "etq rouge" }, tr("Expiré")));
+  }));
+  if (!abos.length) liste.append(h("div", { class: "vide bloc" }, tr("Aucun abonné pour le moment.")));
+
+  // Réglages des moyens de paiement
+  const champ = (id, libelle, valeur, aide) => {
+    const i = h("input", { type: "text", id, value: valeurParam(valeur), autocomplete: "off" });
+    return [i, h("div", null, h("label", { for: id }, libelle), i, aide ? h("div", { class: "muet petit", style: "margin-top:4px" }, aide) : null)];
+  };
+  const [wave, cWave] = champ("p-wave", tr("Numéro Wave qui reçoit les paiements"), parametres.wave_numero);
+  const [om, cOm] = champ("p-om", tr("Numéro Orange Money qui reçoit les paiements"), parametres.orange_numero);
+  const [carte, cCarte] = champ("p-carte", tr("Lien de paiement par carte Visa / Mastercard"), parametres.carte_lien, tr("Le lien « https://… » de votre page de paiement chez un prestataire (PayDunya, CinetPay, PayTech…). Laissez vide tant que vous n'en avez pas."));
+  const [essai, cEssai] = champ("p-essai", tr("Durée de l'essai gratuit (jours)"), parametres.essai_jours);
+  const msgP = h("div");
+  const reglages = h("form", { class: "bloc", onsubmit: async e => {
+    e.preventDefault();
+    try {
+      await rpc("modifier_parametres", { p: { wave_numero: wave.value.trim(), orange_numero: om.value.trim(), carte_lien: carte.value.trim(),
+        essai_jours: Math.round(Number(essai.value)) } });
+      message(msgP, "ok", tr("Réglages enregistrés."));
+    } catch (err) { message(msgP, "err", texteErreur(err)); }
+  } }, h("h3", null, tr("Moyens de paiement")), h("div", { class: "grille g2" }, cWave, cOm), cCarte, h("div", { class: "grille g2" }, cEssai),
+    h("p", { class: "muet petit" }, tr("Un moyen de paiement laissé vide n'est pas proposé aux abonnés.")),
+    h("div", { class: "btns" }, h("button", { class: "btn", type: "submit" }, tr("Enregistrer"))), msgP);
+
+  // Prix des forfaits
+  const msgF = h("div");
+  const prix = h("div", { class: "bloc" }, h("h3", null, tr("Forfaits et prix (par mois)")),
+    (forfaits || []).map(f => {
+      const p = h("input", { type: "text", value: String(f.prix_fcfa), inputmode: "numeric", "aria-label": tr("Prix") + " " + f.nom });
+      const m = h("input", { type: "text", value: f.max_telephones == null ? "" : String(f.max_telephones), inputmode: "numeric", placeholder: tr("illimité"), "aria-label": tr("Téléphones") + " " + f.nom, disabled: f.cible === "client" });
+      const a = h("input", { type: "checkbox", checked: f.actif });
+      return h("div", { class: "grille g3", style: "align-items:end;margin-top:10px" },
+        h("div", null, h("label", null, f.nom + " ", h("span", { class: "muet" }, "(" + tr(f.cible) + ")")), p),
+        h("div", null, h("label", null, tr("Téléphones max")), m),
+        h("div", { style: "display:flex;gap:10px;align-items:center" },
+          h("label", { class: "cocher", style: "margin:0" }, a, tr("Proposé")),
+          h("button", { class: "btn petit second", type: "button", onclick: async () => {
+            try {
+              await rpc("modifier_forfait", { p_code: f.code, p_prix: Math.round(Number(p.value)), p_max: m.value.trim() ? Math.round(Number(m.value)) : null, p_actif: a.checked });
+              message(msgF, "ok", f.nom + " : " + tr("enregistré."));
+            } catch (err) { message(msgF, "err", texteErreur(err)); }
+          } }, tr("Enregistrer"))));
+    }), msgF);
+
+  zone.replaceChildren(
+    h("div", { class: "titre-page" }, h("h1", null, tr("Abonnements"))), chiffres, msg,
+    h("h2", { style: "margin:18px 0 10px" }, tr("Paiements à valider")), attente,
+    h("h2", { style: "margin:18px 0 10px" }, tr("Abonnés")), liste,
+    h("h2", { style: "margin:18px 0 10px" }, tr("Réglages")), reglages, prix);
+}
+
+function fenetreEncaisser(x, forfaits) {
+  const cible = x.client_id ? "client" : "transitaire";
+  const msg = h("div");
+  const selF = h("select", { id: "en-f" }, forfaits.filter(f => f.cible === cible).map(f => h("option", { value: f.code, selected: f.code === x.forfait }, f.nom + " · " + fcfa(f.prix_fcfa) + "/" + tr("mois"))));
+  const selM = h("select", { id: "en-m" }, [1, 2, 3, 6, 12].map(n => h("option", { value: n }, n + " " + tr("mois"))));
+  const note = h("input", { type: "text", id: "en-n", placeholder: tr("Ex. payé en espèces le 12/12") });
+  const btn = h("button", { class: "btn jaune large", type: "submit" }, tr("Enregistrer le paiement"));
+  let fermer;
+  const form = h("form", { onsubmit: async e => {
+    e.preventDefault(); btn.disabled = true;
+    try {
+      await rpc("encaisser", { p: { entreprise_id: x.entreprise_id || "", client_id: x.client_id || "", forfait: selF.value, mois: Number(selM.value), note: note.value.replace(/[<>]/g, "") } });
+      fermer(); router();
+    } catch (err) { btn.disabled = false; message(msg, "err", texteErreur(err)); }
+  } },
+    h("p", { class: "muet", style: "margin-top:0" }, tr("Pour un paiement reçu en main propre ou par virement : l'abonnement de ") + (x.nom || "") + tr(" est prolongé tout de suite.")),
+    h("label", { for: "en-f" }, tr("Forfait")), selF,
+    h("label", { for: "en-m" }, tr("Durée")), selM,
+    h("label", { for: "en-n" }, tr("Note (facultatif)")), note,
+    h("div", { class: "btns" }, btn), msg);
+  fermer = fenetre(tr("Encaisser / prolonger"), form);
+}
+
 // ───────────────────────── Mon compte ─────────────────────────
 function pageCompte(zone) {
   const p = etat.profil;
@@ -1649,6 +2129,7 @@ function pageCompte(zone) {
   const btn = h("button", { class: "btn", type: "submit" }, tr("Changer mon mot de passe"));
   zone.replaceChildren(
     h("h1", { style: "margin-bottom:14px" }, tr("Mon compte")),
+    blocInstallation(),
     h("div", { class: "grille g2" },
       h("div", { class: "bloc" },
         h("dl", { class: "infos" },
